@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+--root {
+    --bg-color: rgba(255, 255, 255, 0.425);
+}
+
+.top-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mid-buttons{
+    display: flex;
+    gap: 20px;
+}
